@@ -1,0 +1,6 @@
+{
+  "name": "EduVision 3D",
+  "description": "AI-powered offline multilingual 3D STEM learning platform transforming textbooks and diagrams into interactive 3D visualizations, regional-language explanations, audio assistance, and offline quizzes.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
