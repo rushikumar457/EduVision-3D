@@ -44,3 +44,7 @@ Or double-click / run:
 - **Interactive 3D Studio (10 Models):** Human Heart, Human Brain, Human Skeleton, Solar System, Plant Cell, Animal Cell, DNA Double Helix, Water Molecule (H₂O), DC Electric Motor, and Earth Interior Structure.
 - **Regional Languages & Voice:** English, Kannada, Hindi, Tamil, Telugu, Malayalam, and Marathi with offline caching and browser speech synthesis.
 - **Offline-First Storage:** Local SQLite (`backend/eduvision.db`) + browser `IndexedDB` + PWA Service Worker.
+
+
+extract the that file eduvision-3D.zip in vs code or antigravity
+
